@@ -260,7 +260,34 @@ const names=[
  ['Terrabyte Digital','Taken','taken','Earth + byte','US and Australian tech firms'],
  ['Banyte Digital','Blend','clear','Banyan + byte, with Digital','No company found'],
  ['Brightwick Digital','Coined','clear','A spark that lights up, with Digital','No company found'],
- ['Kitewell Digital','Coined','clear','Things that rise well, with Digital','No company found']
+ ['Kitewell Digital','Coined','clear','Things that rise well, with Digital','No company found'],
+ ['Digital Saveera','Digital first','clear','Saveera = dawn, a new morning','No company found'],
+ ['Digital Sudaya','Digital first','clear','Sudaya = a good rising, kindness','No company found'],
+ ['Digital Sunleaf','Digital first','clear','Sunlight + new leaf: growth, clean, hopeful','No company found'],
+ ['Digital Kindlight','Digital first','clear','Kind + light: warm, purpose-driven','No company found'],
+ ['Digital Lightwell','Digital first','clear','A lightwell lets daylight into a building','No company found'],
+ ['Digital Goodlight','Digital first','clear','Good + light: positive, honest','No company found'],
+ ['Digital Navkiran','Digital first','caution','Nav + kiran = a new ray of light','No firm; a student program with this name exists'],
+ ['Digital Udbhav','Digital first','clear','Origin, a new beginning','No company found'],
+ ['Digital Sopaan','Digital first','clear','Steps toward progress','No company found'],
+ ['Digital Kalpa','Digital first','clear','Imagination, a new age','No company found'],
+ ['Digital Ember','Digital first','clear','A small warm glow','No company found'],
+ ['Digital Wick','Digital first','clear','The thing that carries the flame','No company found'],
+ ['Ujas Digital','Digital last','caution','Ujas = first light (Gujarati)','A small Facebook page uses it'],
+ ['Digital Sattva','Taken','taken','Purity, goodness','Sattva Digital (UK), Sattva Digital Agency, Sattva Digital Commons Foundation'],
+ ['Digital Navya','Taken','taken','Young, new','Navya Digital Solutions LLP + agencies'],
+ ['Digital Prabhat','Taken','taken','Dawn','Digital Prabhat, a Patna agency'],
+ ['Digital Prana','Taken','taken','Life breath','Digital Prana LLC (US) + a Pune agency'],
+ ['Digital Halo','Taken','taken','Halo','A data centre company'],
+ ['Digital Anant','Taken','taken','Infinite','A Chandigarh agency'],
+ ['Digital Sangam','Taken','taken','Confluence','Tamil Nadu govt AI program + an agency'],
+ ['Digital Ankur','Taken','taken','A sprout','A Noida agency'],
+ ['Digital Shubhra','Taken','taken','Pure white','Digital Shubhra Group, Nanded'],
+ ['Digital Brightleaf','Taken','taken','Bright leaf','BrightLeaf Digital (US)'],
+ ['Digital Loom','Taken','taken','Weaving','The Digital Loom (US/India IT firm)'],
+ ['Digital Acre','Taken','taken','Land','Digital Acre, a dev and marketing studio'],
+ ['Digital Kite / Quill / Orchard / Lantern / Harbour','Taken','taken','—','Agencies in the US/UK'],
+ ['Digital Kriti / Ojas / Banyan','Taken','taken','—','Indian, Nepal or similar-named agencies']
 ].map(([n,g,s,m,note])=>({n,g,s,m,note}));
 
 const $=id=>document.getElementById(id);
@@ -333,7 +360,7 @@ function short(){
   <div class="tests">${S.map((s,i)=>`<label><input type="checkbox" data-n="${esc(n)}" data-i="${i}" ${t[i]?'checked':''}>${s}</label>`).join('')}</div>
   <div style="display:flex;gap:8px;align-items:center"><div class="score">${c}/5</div><button type="button" class="star" aria-label="Remove ${esc(n)}" data-r="${esc(n)}">✕</button></div></div>`}).join('');
 }
-const groups=['','My blends','Blend','Coined','Indian','Family','Phrase','Taken'];
+const groups=['','My blends','Blend','Coined','Indian','Family','Phrase','Digital first','Digital last','Taken'];
 $('fg').innerHTML=groups.map(g=>`<option value="${g}">${g||'All types'}</option>`).join('');
 function all(){lab();short();list();save()}
 

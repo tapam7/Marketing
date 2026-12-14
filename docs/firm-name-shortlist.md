@@ -118,6 +118,27 @@ Use your father's surname if it differs.
 
 ---
 
+## 🌅 "Digital ___" names: hopeful, clean, light (checked 2026-12-14)
+
+Format: **Digital [word]**, registered as e.g. *Digital Saveera (Proprietor: [Father's name])*.
+
+| # | Name | Meaning | Check |
+|---|---|---|---|
+| 1 | **Digital Saveera** | Saveera = dawn. A new morning: hopeful, fresh, young | ✅ none found |
+| 2 | **Digital Sunleaf** | Sunlight + a new leaf: clean, green, growing | ✅ none found |
+| 3 | **Digital Kindlight** | Kind + light: warm, honest, purpose-driven | ✅ none found |
+| 4 | **Digital Sudaya** | Sanskrit: a good rising, kindness (divine feel) | ✅ none found |
+| 5 | **Digital Udbhav** | Origin, new beginnings | ✅ none found |
+| 6 | **Digital Lightwell** | A lightwell brings daylight into a building | ✅ none found |
+| 7 | **Digital Goodlight** | Good + light | ✅ none found |
+| 8 | **Digital Sopaan** | Steps toward progress | ✅ none found |
+| 9 | **Digital Kalpa** | Imagination, a new age | ✅ none found |
+| 10 | **Digital Navkiran** | A new ray of light | ⚠️ a student program uses it |
+
+Taken: Digital Sattva, Navya, Prabhat, Prana, Halo, Anant, Sangam, Ankur, Shubhra, Brightleaf, Loom, Acre, Kite, Quill, Orchard, Lantern, Harbour, Kriti, Ojas, Banyan.
+
+---
+
 ## ❌ Researched and rejected (already in use)
 
 | Name | Who uses it |
