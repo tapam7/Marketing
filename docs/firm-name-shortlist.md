@@ -137,6 +137,23 @@ Format: **Digital [word]**, registered as e.g. *Digital Saveera (Proprietor: [Fa
 
 Taken: Digital Sattva, Navya, Prabhat, Prana, Halo, Anant, Sangam, Ankur, Shubhra, Brightleaf, Loom, Acre, Kite, Quill, Orchard, Lantern, Harbour, Kriti, Ojas, Banyan.
 
+### "___ Digital" format (Digital as the second word), checked 2026-12-14
+
+| # | Name | Meaning | Check |
+|---|---|---|---|
+| 1 | **Saveera Digital** | Dawn, a new morning | ✅ none found |
+| 2 | **Kindlight Digital** | Kind + light | ✅ none found |
+| 3 | **Sunleaf Digital** | Sunlight + a new leaf | ✅ (only a music track) |
+| 4 | **Sudaya Digital** | A good rising, kindness | ✅ none found |
+| 5 | **Navkiran Digital** | A new ray of light | ✅ none found |
+| 6 | **Goodlight Digital** | Good + light | ✅ none found |
+| 7 | **Sopaan Digital** | Steps toward progress | ✅ none found |
+| 8 | **Brightwick Digital** | A spark that lights up | ✅ none found |
+| — | Udbhav Digital | Origin | ⚠️ a school education program |
+| — | Kalpa Digital | Imagination | ⚠️ Kalpa Digital Health |
+
+Taken in this format: Lightwell Digital (Cape Town agency), Prabhaav Digital (Indore), Shubhodaya Digital Studio.
+
 ---
 
 ## ❌ Researched and rejected (already in use)
