@@ -137,6 +137,24 @@ Format: **Digital [word]**, registered as e.g. *Digital Saveera (Proprietor: [Fa
 
 Taken: Digital Sattva, Navya, Prabhat, Prana, Halo, Anant, Sangam, Ankur, Shubhra, Brightleaf, Loom, Acre, Kite, Quill, Orchard, Lantern, Harbour, Kriti, Ojas, Banyan.
 
+### ⭐ English-only "___ Digital" names (latest direction, 2026-12-14)
+No Hindi or Sanskrit words: clients are in the US, UK, Canada, Ireland, Norway and Singapore.
+
+| # | Name | Meaning | Web search |
+|---|---|---|---|
+| 1 | **Kindlight Digital** | Kind + light: warm, honest, purpose-driven | ✅ none found |
+| 2 | **Dawnfield Digital** | A field at dawn: fresh start, open space | ✅ none found |
+| 3 | **Truebloom Digital** | Honest growth that flowers | ✅ none found |
+| 4 | **Sunleaf Digital** | Sunlight + a new leaf: clean, green | ✅ (only a music artist) |
+| 5 | **Gracelight Digital** | Grace + light: gentle, slightly divine | ✅ none found |
+| 6 | **Goldenhour Digital** | The warm light just after sunrise | ✅ none found |
+| 7 | **Clearbloom Digital** | Clean + growing | ✅ none found |
+| 8 | **Kindsprout Digital** | Kind + a new sprout: young, green | ✅ none found |
+| 9 | **Brightwick Digital** | A spark that lights things up | ✅ none found |
+| 10 | **Kitewell Digital** | Things that rise well | ✅ none found |
+
+Taken: Daybright Digital (Dallas), Hopewell Digital (Portland), Fairlight Digital (Australia), Dayspring Digital (UK), Lightwell Digital (Cape Town). Goodlight Digital is a print shop in the Philippines (caution).
+
 ### "___ Digital" format (Digital as the second word), checked 2026-12-14
 
 | # | Name | Meaning | Check |

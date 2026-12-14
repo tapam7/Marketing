@@ -284,6 +284,20 @@ const names=[
  ['Udbhav Digital','Digital last','caution','Origin, new beginnings','A school education program is called Udbhav Digital'],
  ['Kalpa Digital','Digital last','caution','Imagination','Kalpa Digital Health (blockchain product)'],
  ['Lightwell Digital','Taken','taken','Lightwell','Cape Town agency'],
+ ['Dawnfield Digital','English','clear','A field at dawn: fresh start, open space','No company found'],
+ ['Truebloom Digital','English','clear','Honest growth that flowers','No company found'],
+ ['Gracelight Digital','English','clear','Grace + light: gentle, a little divine','No company found'],
+ ['Clearbloom Digital','English','clear','Clean + growing','No company found'],
+ ['Kindsprout Digital','English','clear','Kind + a new sprout: young, green','No company found'],
+ ['Sunkind Digital','English','clear','Sun + kind: warm, positive','No company found'],
+ ['Lumenleaf Digital','English','clear','Light + leaf','No company found'],
+ ['Goldenhour Digital','English','clear','The warm light just after sunrise','No company found'],
+ ['Brightfold Digital','English','caution','Bright + fold (to bring together)','Used as a fake sample logo in one design portfolio'],
+ ['Daybright Digital','Taken','taken','Day + bright','Dallas nonprofit tech firm'],
+ ['Hopewell Digital','Taken','taken','Hope + well','Portland web design studio'],
+ ['Fairlight Digital','Taken','taken','Fair light','Australian tech consultancy'],
+ ['Dayspring Digital','Taken','taken','Dawn','UK marketing agency (Manchester/London)'],
+ ['Upbright / Sunwise Digital','Taken','caution','—','A training course and a Chinese control-tech firm'],
  ['Prabhaav Digital','Taken','taken','Impact','Indore consultancy'],
  ['Shubhodaya Digital','Taken','taken','Auspicious dawn','Shubhodaya Digital Studio (photo studio)'],
  ['Digital Sattva','Taken','taken','Purity, goodness','Sattva Digital (UK), Sattva Digital Agency, Sattva Digital Commons Foundation'],
@@ -372,7 +386,7 @@ function short(){
   <div class="tests">${S.map((s,i)=>`<label><input type="checkbox" data-n="${esc(n)}" data-i="${i}" ${t[i]?'checked':''}>${s}</label>`).join('')}</div>
   <div style="display:flex;gap:8px;align-items:center"><div class="score">${c}/5</div><button type="button" class="star" aria-label="Remove ${esc(n)}" data-r="${esc(n)}">✕</button></div></div>`}).join('');
 }
-const groups=['','My blends','Blend','Coined','Indian','Family','Phrase','Digital first','Digital last','Taken'];
+const groups=['','My blends','Blend','Coined','Indian','Family','Phrase','English','Digital first','Digital last','Taken'];
 $('fg').innerHTML=groups.map(g=>`<option value="${g}">${g||'All types'}</option>`).join('');
 function all(){lab();short();list();save()}
 
