@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firm name lab</title>
+<meta name="claude:search" content="An interactive firm name lab for choosing a business name. Blend word parts from marketing, tech, growth and Indian-language word banks into new names, browse researched name options with their conflict-check status, open quick search links for company registers, trademarks and domains, and keep a shortlist with a five-test checklist. Green and pink label-style design, like a naming workbook or brand name generator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#eef7f2);--em:#00a86b;--emd:light-dark(#00a86b,#0b6e49);--pk:light-dark(#ffd6e0,#3a1b25);--pki:light-dark(#0b0b0b,#ffd6e0);--line:light-dark(#0b0b0b,#2c4a3d);--soft:light-dark(#f2faf6,#0a2419);--mut:light-dark(#4a4a4a,#a9c2b6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px)}
+h2{font-size:clamp(24px,3vw,34px);margin-bottom:6px}
+p{margin:.4em 0}
+.mut{color:var(--mut)}
+small,.sm{font-size:13px}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer;min-height:44px;border:2px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 14px;font-weight:600}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+select,input[type=search]{min-height:44px;border:2px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--bg)}
+a{color:inherit}
+/* hero / builder */
+#lab{background:var(--emd);color:#fff}
+#lab .mut{color:#d6f5e8}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:end;margin-bottom:20px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.pick{background:rgba(0,0,0,.18);border-radius:14px;padding:14px}
+.pick h3{font-size:18px;margin-bottom:8px}
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.cats button{border-color:#fff;background:transparent;color:#fff;min-height:36px;padding:4px 10px;font-size:14px}
+.cats button[aria-pressed=true]{background:#fff;color:#04140d}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{border:0;background:#fff;color:#04140d;padding:6px 12px;min-height:40px}
+.chips button[aria-pressed=true]{background:#ffd6e0;box-shadow:inset 0 0 0 3px #04140d}
+.chips button span{display:block;font-weight:400;font-size:12px;color:#3d5c50}
+.out{margin-top:16px;background:#fff;color:#0b0b0b;border-radius:16px;padding:16px;display:grid;gap:12px}
+.formula{font-size:15px}
+.blends{display:flex;flex-wrap:wrap;gap:10px}
+.blend{border:2px solid #0b0b0b;border-radius:12px;padding:10px 12px;background:#fff;color:#0b0b0b;text-align:left;min-width:150px;flex:1 1 150px}
+.blend b{font-size:24px;display:block;line-height:1.1}
+.meter{height:8px;background:#e3ece8;border-radius:4px;margin:8px 0 4px;overflow:hidden}
+.meter i{display:block;height:100%;background:#00a86b}
+.blend.sel{background:#ffd6e0}
+.preview{border-top:2px dashed #0b0b0b;padding-top:12px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.card{font-size:clamp(22px,3vw,30px);font-weight:800;line-height:1.1}
+.card small{display:block;font-weight:400;font-size:14px;color:#4a4a4a;margin-top:4px}
+/* list */
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.tools input{flex:1 1 220px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px;font-size:14px}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:2px solid var(--line)}
+.s-clear{background:#00a86b}.s-caution{background:#ffc93c}.s-taken{background:#e5484d}.s-unchecked{background:transparent}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:12px}
+.item{border:2px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:6px;background:var(--bg)}
+.item.taken{opacity:.72}
+.ih{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.ih b{font-size:21px;line-height:1.15}
+.star{min-height:40px;min-width:44px;padding:4px 8px;font-size:20px;line-height:1}
+.star[aria-pressed=true]{background:var(--pk);color:var(--pki)}
+.tag{font-size:13px;color:var(--mut)}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.links a{font-size:13px;border:1.5px solid var(--line);border-radius:999px;padding:4px 10px;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.links a:hover{background:var(--soft)}
+/* shortlist */
+#short{background:var(--pk);color:var(--pki)}
+#short .mut{color:inherit;opacity:.8}
+.sl{display:grid;gap:12px;margin-top:14px}
+.srow{background:var(--bg);color:var(--ink);border-radius:14px;padding:14px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) auto;gap:14px;align-items:center}
+@media(max-width:760px){.srow{grid-template-columns:minmax(0,1fr)}}
+.srow b{font-size:22px;display:block;line-height:1.1}
+.tests{display:flex;flex-wrap:wrap;gap:6px 14px}
+.tests label{display:flex;gap:6px;align-items:center;font-size:14px;min-height:32px}
+.tests input{width:20px;height:20px;accent-color:#00a86b}
+.score{font-weight:800;font-size:22px;text-align:center}
+.empty{background:var(--bg);color:var(--ink);border-radius:14px;padding:20px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:14px}
+.how div{border-top:3px solid var(--ink);padding-top:8px}
+.how b{display:block}
+@media(prefers-reduced-motion:no-preference){.blend,.chips button{transition:background .15s}}
+</style>
+</head>
+<body>
+
+<section id="lab" class="band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>Firm name lab</h1>
+    <p class="mut">Blend one part about brand or growth with one part about digital. Every half carries a meaning.</p>
+   </div>
+   <label class="sm">Registered as
+    <select id="suffix">
+     <option>Digital Services</option>
+     <option>Technologies</option>
+     <option>Consulting</option>
+     <option>Digital</option>
+    </select>
+   </label>
+  </div>
+  <div class="grid2">
+   <div class="pick"><h3>First half</h3><div class="cats" id="catA"></div><div class="chips" id="chipA"></div></div>
+   <div class="pick"><h3>Second half</h3><div class="cats" id="catB"></div><div class="chips" id="chipB"></div></div>
+  </div>
+  <div class="out">
+   <div class="formula" id="formula"></div>
+   <div class="blends" id="blends"></div>
+   <div class="preview">
+    <div class="card" id="card"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+     <button id="save">Add to shortlist</button>
+     <button id="check">Check this name</button>
+    </div>
+   </div>
+   <div class="links" id="blinks"></div>
+  </div>
+ </div>
+</section>
+
+<section id="short" class="band">
+ <div class="wrap">
+  <div class="top">
+   <div><h2>Your shortlist</h2><p class="mut">Tick each test once you've checked it. Saved in this browser only.</p></div>
+   <button id="copy">Copy shortlist</button>
+  </div>
+  <div class="sl" id="sl"></div>
+ </div>
+</section>
+
+<section id="all" class="band">
+ <div class="wrap">
+  <h2>Every researched name</h2>
+  <p class="mut">Checked by web search on 14 Dec 2026. Re-check on MCA and IP India before registering.</p>
+  <div class="tools">
+   <input type="search" id="q" placeholder="Search names or meanings" aria-label="Search names">
+   <select id="fs" aria-label="Filter by status">
+    <option value="">All statuses</option>
+    <option value="clear">No clash found</option>
+    <option value="caution">Use with care</option>
+    <option value="unchecked">Not checked</option>
+    <option value="taken">Taken — avoid</option>
+   </select>
+   <select id="fg" aria-label="Filter by type"></select>
+  </div>
+  <div class="legend">
+   <span><i class="dot s-clear"></i>No clash found</span>
+   <span><i class="dot s-caution"></i>Similar exists elsewhere</span>
+   <span><i class="dot s-unchecked"></i>Not checked</span>
+   <span><i class="dot s-taken"></i>Taken — avoid</span>
+  </div>
+  <div class="list" id="list"></div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+ <div class="wrap">
+  <h2>The five tests</h2>
+  <div class="how">
+   <div><b>Say it once</b>A US or UK client can spell it after hearing it once.</div>
+   <div><b>Hints digital or brand</b>At least one half means digital, brand or growth.</div>
+   <div><b>Short</b>Under 10 letters, or two short words.</div>
+   <div><b>Lasts 5 years</b>Still true if the firm becomes an IT company.</div>
+   <div><b>Clear of conflicts</b>Nothing close on Google, MCA or IP India (classes 35, 42, 9).</div>
+  </div>
+ </div>
+</section>
+
+<script>
+{
+const parts={
+ 'Brand':[['brand','identity'],['mark','a sign, a brand'],['reach','audience'],['story','narrative'],['voice','tone'],['spark','the first idea'],['signal','a clear message'],['buzz','attention']],
+ 'Digital':[['byte','data'],['bit','digital unit'],['pixel','screens'],['code','software'],['sync','automation'],['logic','systems'],['flow','workflows'],['net','networks']],
+ 'Growth':[['grow','growth'],['rise','going up'],['lift','a boost'],['scale','growing big'],['root','foundations'],['up','upward']],
+ 'Clarity':[['lumen','light'],['lux','brightness'],['clar','clarity'],['beacon','a guide'],['wick','a spark that lights up']],
+ 'Indian':[['banyan','wide-growing tree'],['yukti','strategy, ingenuity'],['kalpa','imagination'],['ojas','vitality'],['udbhav','origin'],['kriti','creation']]
+};
+const S=['Say it once','Hints digital/brand','Short','Lasts 5 years','Clear of conflicts'];
+const names=[
+ ['Banyte','Blend','clear','Banyan (wide growth) + byte (digital)','Only appears as a surname'],
+ ['Brandyan','Blend','unchecked','Brand + banyan',''],
+ ['Kalpix','Blend','unchecked','Kalpa (imagination) + pixel',''],
+ ['Brandwick','Blend','unchecked','Brand + wick (the spark)',''],
+ ['Lumenroot','Blend','unchecked','Lumen (light) + root (growth)',''],
+ ['Banyanworks','Coined','clear','Banyan tree: deep roots, many branches',''],
+ ['Lanternfield','Coined','clear','A guiding light across a wide field',''],
+ ['Quillstone','Coined','clear','Creativity + solid foundation','Two unrelated US LLCs only'],
+ ['Brightwick','Coined','clear','A small spark, big light',''],
+ ['Brightquill','Coined','clear','Bright ideas, written well',''],
+ ['Kitefield','Coined','caution','Rising high over open ground','Small US data tool and LLC'],
+ ['Ironquill','Coined','unchecked','Strong ideas, built to last',''],
+ ['Wovenpath','Coined','unchecked','Many services woven into one path',''],
+ ['Lumenfield','Coined','unchecked','Light + space to grow',''],
+ ['Sparrowline','Coined','unchecked','Small, quick, everywhere',''],
+ ['Clearforge','Coined','unchecked','Clear thinking, forged into systems',''],
+ ['Kitewell','Coined','unchecked','Things that rise well',''],
+ ['Maplequill','Coined','unchecked','Warmth + craft',''],
+ ['Cedarlight','Coined','unchecked','Durable + clear',''],
+ ['Tallwick','Coined','unchecked','A tall flame: visibility',''],
+ ['Silverkite','Coined','unchecked','Premium, rising',''],
+ ['Oakfold','Coined','unchecked','Strength + many layers',''],
+ ['Truewick','Coined','unchecked','An honest spark',''],
+ ['Udbhav','Indian','clear','Origin, emergence',''],
+ ['Kriti','Indian','unchecked','Creation, a work of art',''],
+ ['Prayatna','Indian','unchecked','Effort, endeavour',''],
+ ['Kalpa','Indian','unchecked','Imagination, an idea',''],
+ ['Ojas','Indian','unchecked','Vitality, inner strength',''],
+ ['Nirmiti','Indian','unchecked','Creation, building',''],
+ ['Sopaan','Indian','unchecked','Steps towards progress',''],
+ ['Aakar','Indian','unchecked','Giving shape to ideas',''],
+ ['Disha','Indian','unchecked','Direction','Common word, likely crowded'],
+ ['Ankur','Indian','unchecked','Sprout, new growth','Common word, likely crowded'],
+ ['Sankalp','Indian','unchecked','Resolve','Common word, likely crowded'],
+ ['Utkarsh','Indian','unchecked','Excellence','Common word, likely crowded'],
+ ['Jaswal Digital Services','Family','unchecked','Family name',''],
+ ['Jaswal Technologies','Family','unchecked','Family name',''],
+ ['Jaswal Consulting','Family','unchecked','Family name',''],
+ ['Jaswal Infotech','Family','unchecked','Family name',''],
+ ['Jaswal Global Services','Family','unchecked','Family name',''],
+ ['Jaswal Creative Labs','Family','unchecked','Family name',''],
+ ['Jaswal Brandworks','Family','unchecked','Family name',''],
+ ['Jaswal Digital Works','Family','caution','Family name','"Jaswal Digital Art", a photographer in Mohali'],
+ ['First Light Digital','Phrase','unchecked','A fresh start',''],
+ ['Open Field Technologies','Phrase','unchecked','Room to grow',''],
+ ['High Tide Digital','Phrase','unchecked','Momentum',''],
+ ['Second Spring Technologies','Phrase','unchecked','Renewal',''],
+ ['Copper Bell Digital','Phrase','unchecked','Being heard',''],
+ ['Tall Pine Technologies','Phrase','unchecked','Steady growth',''],
+ ['North Window Digital','Phrase','unchecked','A clear view ahead',''],
+ ['Ten Rivers Digital','Phrase','unchecked','Many channels, one flow',''],
+ ['Long Table Consulting','Phrase','unchecked','Everyone at the table',''],
+ ['Blue Kettle Digital','Phrase','unchecked','Warm and friendly',''],
+ ['Fieldnote Technologies','Phrase','unchecked','Careful observation',''],
+ ['Clear Harbour Digital','Phrase','unchecked','A safe, clear base',''],
+ ['Saarthi Digital','Taken','taken','Charioteer','Several Indian digital agencies'],
+ ['Aarohan Digital','Taken','taken','Ascent','Several Indian Pvt Ltds'],
+ ['Vyom Digital','Taken','taken','Sky','Vyom Digital Services Pvt Ltd'],
+ ['Yukti Digital','Taken','taken','Strategy','Delhi digital agency'],
+ ['Anvaya','Taken','taken','Connection','VC firm + Jakarta agency'],
+ ['Jaswal Ventures','Taken','taken','Family name','Family investment office'],
+ ['Northbound Digital','Taken','taken','Heading up','Several US agencies'],
+ ['Uptick Ventures','Taken','taken','A rise','Marketing agency'],
+ ['Tenfold Works','Taken','taken','10x','Indian D2C growth studio'],
+ ['Thinkloom','Taken','taken','Ideas woven','Thinkloom Brand Solution LLP'],
+ ['Markora','Taken','taken','Mark + aura','Markora Digital agency'],
+ ['Rootbyte','Taken','taken','Root + byte','Software company'],
+ ['Kriyabyte','Taken','taken','Action + byte','Indian Pvt Ltd, Dec 2026'],
+ ['Sparkroot','Taken','taken','Spark + root','IT services company'],
+ ['Lumark','Taken','taken','Light + mark','US agency and tech firm'],
+ ['Clarivo','Taken','taken','Clarity','Fintech + UK company']
+].map(([n,g,s,m,note])=>({n,g,s,m,note}));
+
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+let st={a:'Indian',b:'Digital',pa:'banyan',pb:'byte',sel:'',star:{},tests:{},mine:[]};
+try{Object.assign(st,JSON.parse(localStorage.getItem('namelab')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('namelab',JSON.stringify(st))}catch(e){}};
+if(!Object.keys(st.star).length){st.star={'Banyte':1,'Banyanworks':1,'Lanternfield':1}}
+
+const meaning=w=>{for(const c in parts)for(const [p,m] of parts[c])if(p===w)return m;return ''};
+function blendsOf(a,b){
+ const out=new Set();
+ out.add(cap(a)+b);
+ if(a.length>4)out.add(cap(a.slice(0,Math.max(3,a.length-2)))+b);
+ if(b.length>3)out.add(cap(a)+b.slice(1));
+ for(let k=Math.min(a.length,b.length);k>0;k--){if(a.endsWith(b.slice(0,k))){out.add(cap(a)+b.slice(k));break}}
+ out.add(cap(a.slice(0,Math.ceil(a.length/2)+1))+b.slice(Math.floor(b.length/2)));
+ return [...out].filter(x=>x.length>=4&&x.length<=12);
+}
+function score(w){
+ let s=100;const L=w.length;
+ if(L<5)s-=15;if(L>9)s-=(L-9)*10;
+ const cl=w.toLowerCase().match(/[^aeiouy]{3,}/g);if(cl)s-=cl.length*15;
+ if(/(.)\1\1/i.test(w))s-=20;
+ if(/[aeiouy]{3}/i.test(w))s-=10;
+ return Math.max(10,Math.min(100,s));
+}
+function cats(id,key){
+ $(id).innerHTML=Object.keys(parts).map(c=>`<button type="button" aria-pressed="${st[key]===c}" data-c="${c}">${c}</button>`).join('');
+}
+function chips(id,key,pkey){
+ $(id).innerHTML=parts[st[key]].map(([p,m])=>`<button type="button" aria-pressed="${st[pkey]===p}" data-p="${p}">${p}<span>${m}</span></button>`).join('');
+}
+const links=n=>{
+ const q=encodeURIComponent(n),slug=n.toLowerCase().replace(/[^a-z0-9]/g,'');
+ return `<a href="https://www.google.com/search?q=%22${q}%22+India" target="_blank" rel="noopener">Google</a>
+ <a href="https://www.google.com/search?q=%22${q}%22+site%3Azaubacorp.com" target="_blank" rel="noopener">Company register</a>
+ <a href="https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/company-llp-name-search.html" target="_blank" rel="noopener">MCA search</a>
+ <a href="https://tmrsearch.ipindia.gov.in/tmrpublicsearch/" target="_blank" rel="noopener">IP India trademark</a>
+ <a href="https://www.namecheap.com/domains/registration/results/?domain=${slug}.com" target="_blank" rel="noopener">${esc(slug)}.com</a>
+ <a href="https://www.namecheap.com/domains/registration/results/?domain=${slug}.in" target="_blank" rel="noopener">.in</a>`;
+};
+function lab(){
+ cats('catA','a');cats('catB','b');chips('chipA','a','pa');chips('chipB','b','pb');
+ const a=st.pa,b=st.pb;
+ $('formula').innerHTML=`<b>${esc(a)}</b> <span class="mut" style="color:#4a4a4a">(${esc(meaning(a))})</span> + <b>${esc(b)}</b> <span style="color:#4a4a4a">(${esc(meaning(b))})</span>`;
+ const bl=a&&b?blendsOf(a,b):[];
+ if(!bl.includes(st.sel))st.sel=bl[0]||'';
+ $('blends').innerHTML=bl.map(w=>{const sc=score(w);return `<button type="button" class="blend${w===st.sel?' sel':''}" data-w="${esc(w)}"><b>${esc(w)}</b><div class="meter"><i style="width:${sc}%"></i></div><small>Ease ${sc}/100 · ${w.length} letters</small></button>`}).join('');
+ $('card').innerHTML=`${esc(st.sel)} ${esc($('suffix').value)}<small>Proprietor: your father's name · Udyam registered</small>`;
+ $('blinks').innerHTML=st.sel?links(st.sel):'';
+ $('save').textContent=st.star[st.sel]?'On your shortlist ✓':'Add to shortlist';
+}
+function list(){
+ const q=$('q').value.trim().toLowerCase(),fs=$('fs').value,fg=$('fg').value;
+ const all=[...st.mine.map(n=>({n,g:'My blends',s:'unchecked',m:'Built in the lab',note:''})),...names];
+ const rows=all.filter(x=>(!fs||x.s===fs)&&(!fg||x.g===fg)&&(!q||(x.n+' '+x.m+' '+x.note).toLowerCase().includes(q)));
+ $('list').innerHTML=rows.length?rows.map(x=>`<div class="item${x.s==='taken'?' taken':''}">
+  <div class="ih"><div><b><i class="dot s-${x.s}"></i>${esc(x.n)}</b><div class="tag">${esc(x.g)} · ${esc(x.m)}</div></div>
+  ${x.s==='taken'?'':`<button type="button" class="star" aria-pressed="${!!st.star[x.n]}" aria-label="Shortlist ${esc(x.n)}" data-s="${esc(x.n)}">${st.star[x.n]?'★':'☆'}</button>`}</div>
+  ${x.note?`<div class="sm">${esc(x.note)}</div>`:''}
+  <div class="links">${links(x.n)}</div></div>`).join(''):'<p>No names match.</p>';
+}
+function short(){
+ const ns=Object.keys(st.star).filter(n=>st.star[n]);
+ if(!ns.length){$('sl').innerHTML='<div class="empty">Star a name below, or add one from the lab above.</div>';return}
+ $('sl').innerHTML=ns.map(n=>{const t=st.tests[n]||[];const c=t.filter(Boolean).length;
+  return `<div class="srow"><div><b>${esc(n)}</b><span class="sm">${esc(n.includes(' ')?'':$('suffix').value)}</span></div>
+  <div class="tests">${S.map((s,i)=>`<label><input type="checkbox" data-n="${esc(n)}" data-i="${i}" ${t[i]?'checked':''}>${s}</label>`).join('')}</div>
+  <div style="display:flex;gap:8px;align-items:center"><div class="score">${c}/5</div><button type="button" class="star" aria-label="Remove ${esc(n)}" data-r="${esc(n)}">✕</button></div></div>`}).join('');
+}
+const groups=['','My blends','Blend','Coined','Indian','Family','Phrase','Taken'];
+$('fg').innerHTML=groups.map(g=>`<option value="${g}">${g||'All types'}</option>`).join('');
+function all(){lab();short();list();save()}
+
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.c!==undefined){const k=t.parentElement.id==='catA'?'a':'b';st[k]=t.dataset.c;st[k==='a'?'pa':'pb']=parts[t.dataset.c][0][0];st.sel='';all()}
+ else if(t.dataset.p!==undefined){const k=t.parentElement.id==='chipA'?'pa':'pb';st[k]=t.dataset.p;st.sel='';all()}
+ else if(t.dataset.w!==undefined){st.sel=t.dataset.w;all()}
+ else if(t.dataset.s!==undefined){st.star[t.dataset.s]=st.star[t.dataset.s]?0:1;all()}
+ else if(t.dataset.r!==undefined){st.star[t.dataset.r]=0;all()}
+});
+$('save').onclick=()=>{if(!st.sel)return;if(!names.some(x=>x.n===st.sel)&&!st.mine.includes(st.sel))st.mine.unshift(st.sel);st.star[st.sel]=1;all()};
+$('check').onclick=()=>{$('q').value=st.sel;$('fs').value='';$('fg').value='';list();$('all').scrollIntoView({behavior:'smooth'})};
+$('suffix').onchange=all;
+$('q').oninput=list;$('fs').onchange=list;$('fg').onchange=list;
+document.addEventListener('change',e=>{const c=e.target;if(c.dataset&&c.dataset.i!==undefined){const n=c.dataset.n;st.tests[n]=st.tests[n]||[];st.tests[n][+c.dataset.i]=c.checked;short();save()}});
+$('copy').onclick=async()=>{
+ const ns=Object.keys(st.star).filter(n=>st.star[n]);
+ const txt=ns.map(n=>`${n}${n.includes(' ')?'':' '+$('suffix').value} — ${(st.tests[n]||[]).filter(Boolean).length}/5 tests`).join('\n');
+ try{await navigator.clipboard.writeText(txt);$('copy').textContent='Copied ✓'}catch(e){$('copy').textContent='Copy blocked'}
+ setTimeout(()=>$('copy').textContent='Copy shortlist',1800);
+};
+all();
+}
+</script>
+</body>
+</html>
