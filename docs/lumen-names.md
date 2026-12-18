@@ -13,8 +13,8 @@ Checked 2026-12-18 (Verisign RDAP for .com, Namecheap for .in). Domains change f
 
 ## Lumen + word: bare .com taken, but [name]digital.com free
 
-Lumenpath, Lumenrise, Lumenreach, Lumensight, Lumenspark, Lumenflow, Lumenwise, Lumencrest, Lumenpeak, Lumenhaven, Lumenbloom, Lumenfield, Lumenstone, Lumenwave, Lumenkind, Lumenvale, Lumengrove, Lumenoak, Lumenlark (+ Lumenleaf from earlier).
-Taken even with "digital": lumendigital.com, lumenspringdigital.com.
+Lumenpath, Lumenrise, Lumenreach, Lumensight, Lumenspark, Lumenflow, Lumenwise, Lumencrest, Lumenhaven, Lumenbloom, Lumenfield, Lumenstone, Lumenwave, Lumenkind, Lumenvale, Lumengrove, Lumenoak, Lumenlark (+ Lumenleaf from earlier).
+Taken even with "digital": lumendigital.com, lumenspringdigital.com. Lumen Peak Digital: user found it already in use as a business (Dec 2026), even though lumenpeakdigital.com showed unregistered.
 Risk: someone else owns the bare .com, so a future brand clash is possible.
 
 ## Taken as bare .com (100 checked)
