@@ -50,11 +50,11 @@ seenlab.com, seenlabs.com, seenstudio.com, seenworks.com, seenhq.com, seenco.com
 - Well Seen Labs: wellseenlabs.com, wellseenlabsdigital.com, wellseenlabs.in
 - Now Seen Labs: nowseenlabs.com, nowseenlabsdigital.com, nowseenlabs.in
 - So Seen Labs: soseenlabs.com, soseenlabsdigital.com, soseenlabs.in
-- Seen Labstudio: seenlabstudio.com, seenlabstudiodigital.com, seenlabstudio.in
-- Seen Labworks: seenlabworks.com, seenlabworksdigital.com, seenlabworks.in
-- Seen Labgroup: seenlabgroup.com, seenlabgroupdigital.com, seenlabgroup.in
-- Seen Labagency: seenlabagency.com, seenlabagencydigital.com, seenlabagency.in
-- Seen Labmedia: seenlabmedia.com, seenlabmediadigital.com, seenlabmedia.in
+- Seen Lab Studio: seenlabstudio.com, seenlabstudiodigital.com, seenlabstudio.in
+- Seen Lab Works: seenlabworks.com, seenlabworksdigital.com, seenlabworks.in
+- Seen Lab Group: seenlabgroup.com, seenlabgroupdigital.com, seenlabgroup.in
+- Seen Lab Agency: seenlabagency.com, seenlabagencydigital.com, seenlabagency.in
+- Seen Lab Media: seenlabmedia.com, seenlabmediadigital.com, seenlabmedia.in
 - Lab of Seen: labofseen.com, labofseendigital.com, labofseen.in
 - Seen Lab 360: seenlab360.com, seenlab360digital.com, seenlab360.in
 - Seen On Lab: seenonlab.com, seenonlabdigital.com, seenonlab.in
@@ -62,8 +62,8 @@ seenlab.com, seenlabs.com, seenstudio.com, seenworks.com, seenhq.com, seenco.com
 - Seen Labs Co: seenlabsco.com, seenlabscodigital.com, seenlabsco.in
 - Seen Labs HQ: seenlabshq.com, seenlabshqdigital.com, seenlabshq.in
 - Seen Laboratory: seenlaboratory.com, seenlaboratorydigital.com, seenlaboratory.in
-- Seen Labhouse: seenlabhouse.com, seenlabhousedigital.com, seenlabhouse.in
-- Seen Labsstudio: seenlabsstudio.com, seenlabsstudiodigital.com, seenlabsstudio.in
+- Seen Lab House: seenlabhouse.com, seenlabhousedigital.com, seenlabhouse.in
+- Seen Labs Studio: seenlabsstudio.com, seenlabsstudiodigital.com, seenlabsstudio.in
 
 ## Other Seen names (15)
 
@@ -81,4 +81,4 @@ seenlab.com, seenlabs.com, seenstudio.com, seenworks.com, seenhq.com, seenco.com
 - Seen Foundry: seenfoundry.com, seenfoundrydigital.com, seenfoundry.in
 - Seen Camp: seencamp.com, seencampdigital.com, seencamp.in
 - Seen Mint: seenmint.com, seenmintdigital.com, seenmint.in
-- Bold Seen : boldseen.com, boldseendigital.com, boldseen.in
+- Bold Seen: boldseen.com, boldseendigital.com, boldseen.in
