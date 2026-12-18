@@ -41,3 +41,10 @@
 - Lumenova: a well-known AI company.
 
 **Removed because a domain was taken:** Lumera, Lumeon, Lumevo, Lumexa, Lumora, Lumeris, Lumepath, Lumeria (the .com was taken); Lumevia, Lumecore, Lumetra, Lumenest (the .in was taken).
+
+## Plain [name].com check (18 Dec 2026)
+Only **lumeapex.com** is unregistered.
+- **lumeriva.com:** expired and in its redemption period. It may become available if the owner doesn't renew.
+- **Every other plain [name].com:** registered, lumevan.com included.
+
+The [name]digital.com and [name].in domains listed above are still free.
