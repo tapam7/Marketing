@@ -101,3 +101,10 @@ Removed because already in use: Copper Finch (a UK consultancy and a tattoo shop
 | 91 | Copper Oak Digital | copperoakdigital.com | copperoak.in | warm conductor + strength and longevity |
 | 92 | Copper Lark Digital | copperlarkdigital.com | copperlark.in | warm conductor + a bird that sings as it rises |
 | 93 | Silver Wren Digital | silverwrendigital.com | silverwren.in | polished and bright + a small, bold songbird |
+| 94 | Cobalt Pine Digital | cobaltpinedigital.com | cobaltpine.in | deep blue, strong and modern + evergreen, always growing |
+| 95 | Indigo Pine Digital | indigopinedigital.com | indigopine.in | deep insight + evergreen, always growing |
+| 96 | Slate Pine Digital | slatepinedigital.com | slatepine.in | clean and solid + evergreen, always growing |
+| 97 | Sable Pine Digital | sablepinedigital.com | sablepine.in | rich, dark and premium + evergreen, always growing |
+| 98 | Russet Pine Digital | russetpinedigital.com | russetpine.in | warm autumn red + evergreen, always growing |
+| 99 | Onyx Pine Digital | onyxpinedigital.com | onyxpine.in | bold, precious stone + evergreen, always growing |
+| 100 | Jade Pine Digital | jadepinedigital.com | jadepine.in | calm and valuable + evergreen, always growing |
