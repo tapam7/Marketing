@@ -12,7 +12,7 @@ Checked on 18 Dec 2026.
 Real-word 6-letter names are almost all taken. Of about 1,500 checked today:
 - **Two short words** (Owlray, Skylab, Sunray…): 22 of 500 had a free .com.
 - **Word + ending** (Pingly, Rankit, Glowai…): 13 of 500 had a free .com.
-- **Prefix + word or respelled word** (Upbeam, Gobold, Sygnal, Upword, Seenly…): 0 of 50 had a free .com.
+- **Prefix + word or respelled word** (Upbeam, Goseer, Sygnal, Upword, Seenly…): 0 of 50 had a free .com.
 
 So this list mixes two kinds of names:
 - **Part A:** real words with a short twist. These are the easiest to remember.
