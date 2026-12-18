@@ -65,3 +65,29 @@ Scrypix, Augurna, Vatelix, Vatenet, Sibylum, Prisaj.
 ## Taken (plain .com registered): don't reuse
 
 Seerly, Seeriq, Seerva, Seeron, Seerix, Seerio, Seerna, Seerlab, Seerhub, Seerfox, Seerkey, Seerway, Seerbit, Seerful, Seerist, Seerise, Seerup, Seerpro, Seerova, Seervia, Seerdom, Seerbee, Seerowl, Seerkit, Seernow, Seerfin, Seersun, Seerona, Seenora, Oraclo, Orakle, Oracly, Oravex, Oragrow, Augurly, Augurix, Augura, Augurai, Sibylo, Sibyla, Vatiq, Vatelo, Scryly, Scryon, Scrybe, Omenly, Omenix, Omenify, Prophy, Prophix, Sagevo, Visiro, Visora, Vistiq, Vistora, Delphy, Pythio, Insyte, Aheadly, Seekly, Mystiq, Oculo, Lookiq, Clairvo.
+
+## From "intuit" (intuition), added 18 Dec 2026
+
+All 17 have name.com, namedigital.com and name.in free (same checks as above). Trademarks are not checked. Intuit Inc. (QuickBooks, TurboTax, Mailchimp) is a large company with marketing products, so any "Intu-" name needs a trademark check before use.
+
+| Name | Built from |
+|---|---|
+| **Inturay** | intuition + ray: a flash of insight |
+| **Intujet** | intuition, fast |
+| **Intuwyn** | intuition + win |
+| **Intuoak** | intuition + oak: wise, grounded |
+| **Intufly** | intuition that takes off |
+| **Intujoy** | intuition + joy |
+| **Intuova** | intuition + nova (new star) |
+| **Intuoro** | intuition + oro (gold) |
+| Intupix | intuition + pixel |
+| Intulyn | soft ending |
+| Intukai | intuition + kai (sea) |
+| Intuado | Spanish-style ending |
+| Intuelm | intuition + elm |
+| Intuspa | intuition + spa (calm) |
+| Intuby | intuition, at hand |
+| Tuitvo | "tuit" + vo |
+| Inzuit | respelled "intuit" |
+
+Taken (.com registered): Intuvo, Intuva, Intuly, Intuix, Inturo, Intuzo, Intulux, Intugro, Intuko, Intuna, Intuvia, Intuera, Intuzen, Intuvex, Intulio, Intunex, Intuira, Intuela, Intuso, Intuity, Intuis, Tuitly, Tuitiq, Tuitzo, Intyra, Intivo, Intwit, Intuel, Intuen, Intular, Intuem, Intusee, Intuvue, Intuway, Intusky, Intuhue, Intubee.
