@@ -5,7 +5,7 @@ Checked on 18 Dec 2026.
 **Domains:**
 - **name.com:** free for all 50 (Vercel domain lookup).
 - **namedigital.com:** free for all 50 (Vercel domain lookup).
-- **name.in:** ⏳ not checked yet. The .in lookup service couldn't be reached today. See the bottom of this page.
+- **name.in:** free for all 50 (official .in registry lookup, NIXI RDAP).
 
 ## The honest picture
 
@@ -105,7 +105,7 @@ So this list mixes two kinds of names:
 |---|---|
 | name.com free | ✅ all 50 |
 | namedigital.com free | ✅ all 50 |
-| name.in free | ⏳ **not checked yet**: today's .in lookup was unavailable |
+| name.in free | ✅ all 50 (not registered at the .in registry) |
 | Trademarks (WIPO, IP India, USPTO) | ⏳ not checked |
 | MCA company name, Google, social handles | ⏳ not checked |
 
