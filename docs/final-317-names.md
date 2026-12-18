@@ -1,0 +1,356 @@
+# Final list: 317 names with [name]digital.com and [name].in both free
+
+Checked 18 December 2026.
+
+## The rule
+
+- The first word has 5 to 7 letters. "Digital" comes after it.
+- **[name]digital.com** is free (checked with the official .com registry, Verisign).
+- **[name].in** is free (checked with Namecheap).
+- Every name is about visibility, marketing or growth.
+- The plain [name].com is not part of the rule. At 5 to 7 letters it is almost always taken.
+
+Domains get registered every day, so check your favourite again on the day you buy it. Buy both domains on the same day.
+
+These are domain checks only. Before you decide, search the name on Google and LinkedIn, and on the trademark register in the countries you will sell in (India, US, UK).
+
+## My top 10
+
+| # | Name | Meaning | Domains |
+|---|---|---|---|
+| 1 | **Seenway Digital** | the way to be seen | seenwaydigital.com, seenway.in |
+| 2 | **Keyrise Digital** | key growth | keyrisedigital.com, keyrise.in |
+| 3 | **Northup Digital** | going up, heading north | northupdigital.com, northup.in |
+| 4 | **Knownup Digital** | become known | knownupdigital.com, knownup.in |
+| 5 | **Notedup Digital** | get noticed | notedupdigital.com, notedup.in |
+| 6 | **Toplift Digital** | lift to the top | topliftdigital.com, toplift.in |
+| 7 | **Glintup Digital** | a spark of light, rising | glintupdigital.com, glintup.in |
+| 8 | **Apexup Digital** | climb to the top | apexupdigital.com, apexup.in |
+| 9 | **Seenlab Digital** | a lab for being seen | seenlabdigital.com, seenlab.in |
+| 10 | **Heroway Digital** | make the client the hero | herowaydigital.com, heroway.in |
+
+## Seen and known (visibility) (170)
+
+- Beamlab Digital: beamlabdigital.com, beamlab.in
+- Beamsky Digital: beamskydigital.com, beamsky.in
+- Beamtop Digital: beamtopdigital.com, beamtop.in
+- Beamway Digital: beamwaydigital.com, beamway.in
+- Buzzhub Digital: buzzhubdigital.com, buzzhub.in
+- Cloutup Digital: cloutupdigital.com, cloutup.in
+- Dawnarc Digital: dawnarcdigital.com, dawnarc.in
+- Dawnhub Digital: dawnhubdigital.com, dawnhub.in
+- Dawnsky Digital: dawnskydigital.com, dawnsky.in
+- Dawnsun Digital: dawnsundigital.com, dawnsun.in
+- Dawntop Digital: dawntopdigital.com, dawntop.in
+- Dawnup Digital: dawnupdigital.com, dawnup.in
+- Dawnway Digital: dawnwaydigital.com, dawnway.in
+- Echoray Digital: echoraydigital.com, echoray.in
+- Echosky Digital: echoskydigital.com, echosky.in
+- Echotop Digital: echotopdigital.com, echotop.in
+- Echoup Digital: echoupdigital.com, echoup.in
+- Echoway Digital: echowaydigital.com, echoway.in
+- Famesky Digital: fameskydigital.com, famesky.in
+- Fameway Digital: famewaydigital.com, fameway.in
+- Fluxray Digital: fluxraydigital.com, fluxray.in
+- Fluxsky Digital: fluxskydigital.com, fluxsky.in
+- Focusup Digital: focusupdigital.com, focusup.in
+- Gleamup Digital: gleamupdigital.com, gleamup.in
+- Glintup Digital: glintupdigital.com, glintup.in
+- Glowone Digital: glowonedigital.com, glowone.in
+- Glowtop Digital: glowtopdigital.com, glowtop.in
+- Glowway Digital: glowwaydigital.com, glowway.in
+- Haloarc Digital: haloarcdigital.com, haloarc.in
+- Halolab Digital: halolabdigital.com, halolab.in
+- Haloray Digital: haloraydigital.com, haloray.in
+- Halosky Digital: haloskydigital.com, halosky.in
+- Halotop Digital: halotopdigital.com, halotop.in
+- Haloup Digital: haloupdigital.com, haloup.in
+- Haloway Digital: halowaydigital.com, haloway.in
+- Heybeam Digital: heybeamdigital.com, heybeam.in
+- Heylead Digital: heyleaddigital.com, heylead.in
+- Heyleap Digital: heyleapdigital.com, heyleap.in
+- Heymark Digital: heymarkdigital.com, heymark.in
+- Heypeak Digital: heypeakdigital.com, heypeak.in
+- Heyrank Digital: heyrankdigital.com, heyrank.in
+- Heyrise Digital: heyrisedigital.com, heyrise.in
+- Heyseen Digital: heyseendigital.com, heyseen.in
+- Heysky Digital: heyskydigital.com, heysky.in
+- Heyview Digital: heyviewdigital.com, heyview.in
+- Hypelab Digital: hypelabdigital.com, hypelab.in
+- Hypeway Digital: hypewaydigital.com, hypeway.in
+- Knownup Digital: knownupdigital.com, knownup.in
+- Lensray Digital: lensraydigital.com, lensray.in
+- Litbeam Digital: litbeamdigital.com, litbeam.in
+- Litglow Digital: litglowdigital.com, litglow.in
+- Litgrow Digital: litgrowdigital.com, litgrow.in
+- Litlead Digital: litleaddigital.com, litlead.in
+- Litleap Digital: litleapdigital.com, litleap.in
+- Litlift Digital: litliftdigital.com, litlift.in
+- Litmark Digital: litmarkdigital.com, litmark.in
+- Litone Digital: litonedigital.com, litone.in
+- Litpath Digital: litpathdigital.com, litpath.in
+- Litpeak Digital: litpeakdigital.com, litpeak.in
+- Litrank Digital: litrankdigital.com, litrank.in
+- Litrise Digital: litrisedigital.com, litrise.in
+- Litseen Digital: litseendigital.com, litseen.in
+- Litsky Digital: litskydigital.com, litsky.in
+- Litwave Digital: litwavedigital.com, litwave.in
+- Loudhub Digital: loudhubdigital.com, loudhub.in
+- Loudsky Digital: loudskydigital.com, loudsky.in
+- Loudup Digital: loudupdigital.com, loudup.in
+- Loudway Digital: loudwaydigital.com, loudway.in
+- Lucidup Digital: lucidupdigital.com, lucidup.in
+- Lumenup Digital: lumenupdigital.com, lumenup.in
+- Lumoray Digital: lumoraydigital.com, lumoray.in
+- Lumosky Digital: lumoskydigital.com, lumosky.in
+- Lumoup Digital: lumoupdigital.com, lumoup.in
+- Lumoway Digital: lumowaydigital.com, lumoway.in
+- Neobeam Digital: neobeamdigital.com, neobeam.in
+- Neolead Digital: neoleaddigital.com, neolead.in
+- Neolift Digital: neoliftdigital.com, neolift.in
+- Neomark Digital: neomarkdigital.com, neomark.in
+- Neonray Digital: neonraydigital.com, neonray.in
+- Neonup Digital: neonupdigital.com, neonup.in
+- Neonway Digital: neonwaydigital.com, neonway.in
+- Neopeak Digital: neopeakdigital.com, neopeak.in
+- Neorank Digital: neorankdigital.com, neorank.in
+- Neoray Digital: neoraydigital.com, neoray.in
+- Neoseen Digital: neoseendigital.com, neoseen.in
+- Neosky Digital: neoskydigital.com, neosky.in
+- Neoup Digital: neoupdigital.com, neoup.in
+- Neoview Digital: neoviewdigital.com, neoview.in
+- Notedup Digital: notedupdigital.com, notedup.in
+- Novaone Digital: novaonedigital.com, novaone.in
+- Novaup Digital: novaupdigital.com, novaup.in
+- Popbeam Digital: popbeamdigital.com, popbeam.in
+- Popglow Digital: popglowdigital.com, popglow.in
+- Popgrow Digital: popgrowdigital.com, popgrow.in
+- Poplead Digital: popleaddigital.com, poplead.in
+- Popleap Digital: popleapdigital.com, popleap.in
+- Poplift Digital: popliftdigital.com, poplift.in
+- Popmark Digital: popmarkdigital.com, popmark.in
+- Poprank Digital: poprankdigital.com, poprank.in
+- Poprise Digital: poprisedigital.com, poprise.in
+- Popsky Digital: popskydigital.com, popsky.in
+- Popview Digital: popviewdigital.com, popview.in
+- Prismup Digital: prismupdigital.com, prismup.in
+- Radarup Digital: radarupdigital.com, radarup.in
+- Rayedge Digital: rayedgedigital.com, rayedge.in
+- Raygrow Digital: raygrowdigital.com, raygrow.in
+- Raylead Digital: rayleaddigital.com, raylead.in
+- Rayleap Digital: rayleapdigital.com, rayleap.in
+- Raylift Digital: rayliftdigital.com, raylift.in
+- Raypath Digital: raypathdigital.com, raypath.in
+- Raypeak Digital: raypeakdigital.com, raypeak.in
+- Rayrank Digital: rayrankdigital.com, rayrank.in
+- Rayrise Digital: rayrisedigital.com, rayrise.in
+- Rayseen Digital: rayseendigital.com, rayseen.in
+- Raysky Digital: rayskydigital.com, raysky.in
+- Raytop Digital: raytopdigital.com, raytop.in
+- Seenhub Digital: seenhubdigital.com, seenhub.in
+- Seenlab Digital: seenlabdigital.com, seenlab.in
+- Seenone Digital: seenonedigital.com, seenone.in
+- Seenray Digital: seenraydigital.com, seenray.in
+- Seensky Digital: seenskydigital.com, seensky.in
+- Seentop Digital: seentopdigital.com, seentop.in
+- Seenway Digital: seenwaydigital.com, seenway.in
+- Sonarup Digital: sonarupdigital.com, sonarup.in
+- Spotray Digital: spotraydigital.com, spotray.in
+- Spotsky Digital: spotskydigital.com, spotsky.in
+- Starray Digital: starraydigital.com, starray.in
+- Sunlead Digital: sunleaddigital.com, sunlead.in
+- Sunlift Digital: sunliftdigital.com, sunlift.in
+- Sunone Digital: sunonedigital.com, sunone.in
+- Sunrank Digital: sunrankdigital.com, sunrank.in
+- Sunsky Digital: sunskydigital.com, sunsky.in
+- Vividup Digital: vividupdigital.com, vividup.in
+- Vivoray Digital: vivoraydigital.com, vivoray.in
+- Vivosky Digital: vivoskydigital.com, vivosky.in
+- Vivoway Digital: vivowaydigital.com, vivoway.in
+- Voxbeam Digital: voxbeamdigital.com, voxbeam.in
+- Voxgrow Digital: voxgrowdigital.com, voxgrow.in
+- Voxlead Digital: voxleaddigital.com, voxlead.in
+- Voxleap Digital: voxleapdigital.com, voxleap.in
+- Voxlift Digital: voxliftdigital.com, voxlift.in
+- Voxmark Digital: voxmarkdigital.com, voxmark.in
+- Voxpeak Digital: voxpeakdigital.com, voxpeak.in
+- Voxrank Digital: voxrankdigital.com, voxrank.in
+- Voxrise Digital: voxrisedigital.com, voxrise.in
+- Voxseen Digital: voxseendigital.com, voxseen.in
+- Voxsky Digital: voxskydigital.com, voxsky.in
+- Voxview Digital: voxviewdigital.com, voxview.in
+- Voxwave Digital: voxwavedigital.com, voxwave.in
+- Wowbeam Digital: wowbeamdigital.com, wowbeam.in
+- Wowgrow Digital: wowgrowdigital.com, wowgrow.in
+- Wowlead Digital: wowleaddigital.com, wowlead.in
+- Wowleap Digital: wowleapdigital.com, wowleap.in
+- Wowlift Digital: wowliftdigital.com, wowlift.in
+- Wowmark Digital: wowmarkdigital.com, wowmark.in
+- Wowpeak Digital: wowpeakdigital.com, wowpeak.in
+- Wowrank Digital: wowrankdigital.com, wowrank.in
+- Wowrise Digital: wowrisedigital.com, wowrise.in
+- Wowseen Digital: wowseendigital.com, wowseen.in
+- Wowsky Digital: wowskydigital.com, wowsky.in
+- Wowview Digital: wowviewdigital.com, wowview.in
+- Yesbeam Digital: yesbeamdigital.com, yesbeam.in
+- Yeslead Digital: yesleaddigital.com, yeslead.in
+- Yeslift Digital: yesliftdigital.com, yeslift.in
+- Yespath Digital: yespathdigital.com, yespath.in
+- Yespeak Digital: yespeakdigital.com, yespeak.in
+- Yesrank Digital: yesrankdigital.com, yesrank.in
+- Yesrise Digital: yesrisedigital.com, yesrise.in
+- Yesview Digital: yesviewdigital.com, yesview.in
+- Yeswave Digital: yeswavedigital.com, yeswave.in
+
+## Rise and climb (growth) (80)
+
+- Acebeam Digital: acebeamdigital.com, acebeam.in
+- Aceglow Digital: aceglowdigital.com, aceglow.in
+- Acelead Digital: aceleaddigital.com, acelead.in
+- Aceleap Digital: aceleapdigital.com, aceleap.in
+- Acelift Digital: aceliftdigital.com, acelift.in
+- Acepath Digital: acepathdigital.com, acepath.in
+- Acepeak Digital: acepeakdigital.com, acepeak.in
+- Aceray Digital: aceraydigital.com, aceray.in
+- Acerise Digital: acerisedigital.com, acerise.in
+- Aceseen Digital: aceseendigital.com, aceseen.in
+- Acesky Digital: aceskydigital.com, acesky.in
+- Aceview Digital: aceviewdigital.com, aceview.in
+- Acewave Digital: acewavedigital.com, acewave.in
+- Aimbeam Digital: aimbeamdigital.com, aimbeam.in
+- Aimglow Digital: aimglowdigital.com, aimglow.in
+- Aimlift Digital: aimliftdigital.com, aimlift.in
+- Aimpath Digital: aimpathdigital.com, aimpath.in
+- Aimrise Digital: aimrisedigital.com, aimrise.in
+- Aimsky Digital: aimskydigital.com, aimsky.in
+- Aimtop Digital: aimtopdigital.com, aimtop.in
+- Aimview Digital: aimviewdigital.com, aimview.in
+- Apexray Digital: apexraydigital.com, apexray.in
+- Apexsky Digital: apexskydigital.com, apexsky.in
+- Apextop Digital: apextopdigital.com, apextop.in
+- Apexup Digital: apexupdigital.com, apexup.in
+- Apexway Digital: apexwaydigital.com, apexway.in
+- Clearup Digital: clearupdigital.com, clearup.in
+- Crestup Digital: crestupdigital.com, crestup.in
+- Gobeam Digital: gobeamdigital.com, gobeam.in
+- Growray Digital: growraydigital.com, growray.in
+- Highhub Digital: highhubdigital.com, highhub.in
+- Highlab Digital: highlabdigital.com, highlab.in
+- Highone Digital: highonedigital.com, highone.in
+- Highray Digital: highraydigital.com, highray.in
+- Joltup Digital: joltupdigital.com, joltup.in
+- Leapone Digital: leaponedigital.com, leapone.in
+- Leapray Digital: leapraydigital.com, leapray.in
+- Leapsky Digital: leapskydigital.com, leapsky.in
+- Leaptop Digital: leaptopdigital.com, leaptop.in
+- Leapway Digital: leapwaydigital.com, leapway.in
+- Lifthub Digital: lifthubdigital.com, lifthub.in
+- Liftray Digital: liftraydigital.com, liftray.in
+- Liftsky Digital: liftskydigital.com, liftsky.in
+- Liftway Digital: liftwaydigital.com, liftway.in
+- Maxleap Digital: maxleapdigital.com, maxleap.in
+- Maxmark Digital: maxmarkdigital.com, maxmark.in
+- Maxpath Digital: maxpathdigital.com, maxpath.in
+- Maxray Digital: maxraydigital.com, maxray.in
+- Maxrise Digital: maxrisedigital.com, maxrise.in
+- Maxsky Digital: maxskydigital.com, maxsky.in
+- Northup Digital: northupdigital.com, northup.in
+- Orbitup Digital: orbitupdigital.com, orbitup.in
+- Peakhub Digital: peakhubdigital.com, peakhub.in
+- Peaklab Digital: peaklabdigital.com, peaklab.in
+- Peakray Digital: peakraydigital.com, peakray.in
+- Peaksky Digital: peakskydigital.com, peaksky.in
+- Peaktop Digital: peaktopdigital.com, peaktop.in
+- Peakway Digital: peakwaydigital.com, peakway.in
+- Proleap Digital: proleapdigital.com, proleap.in
+- Proseen Digital: proseendigital.com, proseen.in
+- Prosky Digital: proskydigital.com, prosky.in
+- Ranksky Digital: rankskydigital.com, ranksky.in
+- Risesky Digital: riseskydigital.com, risesky.in
+- Skyseen Digital: skyseendigital.com, skyseen.in
+- Surgeup Digital: surgeupdigital.com, surgeup.in
+- Topbeam Digital: topbeamdigital.com, topbeam.in
+- Topglow Digital: topglowdigital.com, topglow.in
+- Toplead Digital: topleaddigital.com, toplead.in
+- Topleap Digital: topleapdigital.com, topleap.in
+- Toplift Digital: topliftdigital.com, toplift.in
+- Toppath Digital: toppathdigital.com, toppath.in
+- Topseen Digital: topseendigital.com, topseen.in
+- Upbeam Digital: upbeamdigital.com, upbeam.in
+- Upbloom Digital: upbloomdigital.com, upbloom.in
+- Upleap Digital: upleapdigital.com, upleap.in
+- Upone Digital: uponedigital.com, upone.in
+- Uppath Digital: uppathdigital.com, uppath.in
+- Uppeak Digital: uppeakdigital.com, uppeak.in
+- Upsight Digital: upsightdigital.com, upsight.in
+- Vistaup Digital: vistaupdigital.com, vistaup.in
+
+## Character (trust, brand) (67)
+
+- Boldlab Digital: boldlabdigital.com, boldlab.in
+- Boldone Digital: boldonedigital.com, boldone.in
+- Boldsky Digital: boldskydigital.com, boldsky.in
+- Boldtop Digital: boldtopdigital.com, boldtop.in
+- Braveup Digital: braveupdigital.com, braveup.in
+- Everhub Digital: everhubdigital.com, everhub.in
+- Everlab Digital: everlabdigital.com, everlab.in
+- Fablead Digital: fableaddigital.com, fablead.in
+- Fableap Digital: fableapdigital.com, fableap.in
+- Fablift Digital: fabliftdigital.com, fablift.in
+- Fabmark Digital: fabmarkdigital.com, fabmark.in
+- Fabpeak Digital: fabpeakdigital.com, fabpeak.in
+- Fabrank Digital: fabrankdigital.com, fabrank.in
+- Fabseen Digital: fabseendigital.com, fabseen.in
+- Gloryup Digital: gloryupdigital.com, gloryup.in
+- Herohub Digital: herohubdigital.com, herohub.in
+- Herolab Digital: herolabdigital.com, herolab.in
+- Heroray Digital: heroraydigital.com, heroray.in
+- Herosky Digital: heroskydigital.com, herosky.in
+- Herotop Digital: herotopdigital.com, herotop.in
+- Heroup Digital: heroupdigital.com, heroup.in
+- Heroway Digital: herowaydigital.com, heroway.in
+- Keenlab Digital: keenlabdigital.com, keenlab.in
+- Keensky Digital: keenskydigital.com, keensky.in
+- Keentop Digital: keentopdigital.com, keentop.in
+- Keenup Digital: keenupdigital.com, keenup.in
+- Keenway Digital: keenwaydigital.com, keenway.in
+- Keybeam Digital: keybeamdigital.com, keybeam.in
+- Keyedge Digital: keyedgedigital.com, keyedge.in
+- Keyglow Digital: keyglowdigital.com, keyglow.in
+- Keygrow Digital: keygrowdigital.com, keygrow.in
+- Keylead Digital: keyleaddigital.com, keylead.in
+- Keyleap Digital: keyleapdigital.com, keyleap.in
+- Keylift Digital: keyliftdigital.com, keylift.in
+- Keymark Digital: keymarkdigital.com, keymark.in
+- Keypeak Digital: keypeakdigital.com, keypeak.in
+- Keyrise Digital: keyrisedigital.com, keyrise.in
+- Keyseen Digital: keyseendigital.com, keyseen.in
+- Keysky Digital: keyskydigital.com, keysky.in
+- Keytop Digital: keytopdigital.com, keytop.in
+- Keyview Digital: keyviewdigital.com, keyview.in
+- Mintray Digital: mintraydigital.com, mintray.in
+- Mintsky Digital: mintskydigital.com, mintsky.in
+- Mintway Digital: mintwaydigital.com, mintway.in
+- Nobleup Digital: nobleupdigital.com, nobleup.in
+- Pepgrow Digital: pepgrowdigital.com, pepgrow.in
+- Pepleap Digital: pepleapdigital.com, pepleap.in
+- Peprise Digital: peprisedigital.com, peprise.in
+- Pureup Digital: pureupdigital.com, pureup.in
+- Sagehub Digital: sagehubdigital.com, sagehub.in
+- Sageray Digital: sageraydigital.com, sageray.in
+- Sagesky Digital: sageskydigital.com, sagesky.in
+- Sagetop Digital: sagetopdigital.com, sagetop.in
+- Sageup Digital: sageupdigital.com, sageup.in
+- Vitalup Digital: vitalupdigital.com, vitalup.in
+- Wavesky Digital: waveskydigital.com, wavesky.in
+- Wavetop Digital: wavetopdigital.com, wavetop.in
+- Waveway Digital: wavewaydigital.com, waveway.in
+- Zenbeam Digital: zenbeamdigital.com, zenbeam.in
+- Zenleap Digital: zenleapdigital.com, zenleap.in
+- Zenpath Digital: zenpathdigital.com, zenpath.in
+- Zenpeak Digital: zenpeakdigital.com, zenpeak.in
+- Zenrank Digital: zenrankdigital.com, zenrank.in
+- Zenray Digital: zenraydigital.com, zenray.in
+- Zenseen Digital: zenseendigital.com, zenseen.in
+- Zentop Digital: zentopdigital.com, zentop.in
+- Zenway Digital: zenwaydigital.com, zenway.in
